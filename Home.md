@@ -1,1 +1,1 @@
-Welcome to the MorseLink wiki!
+MorseLink，由BI4MOL开发，旨在降低爱好者的入门成本，并且能最大程度保持学习兴趣。如果有任何建议，欢迎留言或者加入交流群！
