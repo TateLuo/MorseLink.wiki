@@ -12,6 +12,7 @@
 
 (3)使用鼠标左键点击界面上**点击发报**按钮即可开始你的通联啦！
 
+![主页截图&home page screenshout](https://github.com/TateLuo/MorseLink/blob/main/screen_shot/1.7.0.png)
 
 ## 2.发报方式：
 (1)鼠标发报
