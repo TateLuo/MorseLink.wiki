@@ -30,11 +30,11 @@ MorseLink 由 **BI4MOL** 开发，是一款专业级 CW（摩尔斯电码）训�
 
 ### 📘 使用文档
 
-[[点击阅读使用手册](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)
+[点击阅读使用手册](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)
 
 ### 🛠 服务器部署指南
 
-[[点击查看服务器搭建方式](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
+[点击查看服务器搭建方式](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 ---
 
