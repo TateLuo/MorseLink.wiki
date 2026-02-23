@@ -67,11 +67,11 @@ The system integrates **structured stage-based training** with **real-time MQTT-
 
 ### 📘 User Manual
 
-[[Read the User Guide](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)
+[Read the User Guide](https://github.com/TateLuo/MorseLink/wiki/MorseLink%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C_zh_CN)
 
 ### 🛠 Server Deployment Guide
 
-[[Learn How to Deploy Your Own Server](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
+[Learn How to Deploy Your Own Server](https://github.com/TateLuo/MorseLink/wiki/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1%E5%99%A8)
 
 ---
 
